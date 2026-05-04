@@ -1,0 +1,95 @@
+{
+    "metrics": [
+        {
+            "Model": "RF Only",
+            "Accuracy": 0.776,
+            "Precision": 0.686,
+            "Recall": 0.765,
+            "F1 Score": 0.724,
+            "ROC_AUC": 0.852
+        },
+        {
+            "Model": "Isolation Forest Only",
+            "Accuracy": 0.746,
+            "Precision": 0.759,
+            "Recall": 0.496,
+            "F1 Score": 0.6,
+            "ROC_AUC": 0.804
+        },
+        {
+            "Model": "Naive Bayes",
+            "Accuracy": 0.756,
+            "Precision": 0.64,
+            "Recall": 0.83,
+            "F1 Score": 0.723,
+            "ROC_AUC": 0.852
+        },
+        {
+            "Model": "SVM",
+            "Accuracy": 0.785,
+            "Precision": 0.689,
+            "Recall": 0.8,
+            "F1 Score": 0.74,
+            "ROC_AUC": 0.85
+        },
+        {
+            "Model": "Stacking Ensemble",
+            "Accuracy": 0.776,
+            "Precision": 0.695,
+            "Recall": 0.742,
+            "F1 Score": 0.718,
+            "ROC_AUC": 0.846
+        }
+    ],
+    "roc": {
+        "labels": [
+            0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0
+        ],
+        "datasets": [
+            {
+                "label": "Logistic Regression (Best AUC)",
+                "data": [
+                    0,
+                    0.25,
+                    0.45,
+                    0.6,
+                    0.72,
+                    0.81,
+                    0.88,
+                    0.93,
+                    0.97,
+                    0.99,
+                    1.0
+                ],
+                "borderColor": "#3b82f6"
+            },
+            {
+                "label": "RF Only",
+                "data": [
+                    0,
+                    0.15,
+                    0.3,
+                    0.45,
+                    0.58,
+                    0.7,
+                    0.8,
+                    0.88,
+                    0.94,
+                    0.98,
+                    1.0
+                ],
+                "borderColor": "#ef4444"
+            }
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "maritime-ai-dashboard",
+  "version": "1.0.0",
+  "description": "Dynamic frontend for maritime anomaly detection",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "csv-parser": "^3.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
